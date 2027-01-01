@@ -1,0 +1,19 @@
+{
+  "displayName": "BHAVESH",
+  "role": "College student",
+  "location": "Location pending",
+  "about": [
+    {"message":"Working on something new", "date":"TODAY"},
+    {"message":"Exploring new tools and technologies", "date":"THIS WEEK"},
+    {"message":"Building my developer portfolio", "date":"RECENTLY"},
+    {"message":"Starting my coding journey", "date":"EARLIER"}
+  ],
+  "stack": ["HTML", "CSS", "JavaScript", "Python", "Git", "GitHub", "VS Code", "React"],
+  "projects": [
+    {"name":"project-one", "description":"A featured project goes here.", "language":"JavaScript", "tags":["web","interface"], "url":""},
+    {"name":"project-two", "description":"A featured project goes here.", "language":"Python", "tags":["code","tools"], "url":""},
+    {"name":"project-three", "description":"A featured project goes here.", "language":"HTML", "tags":["web","design"], "url":""},
+    {"name":"project-four", "description":"A featured project goes here.", "language":"CSS", "tags":["ui","creative"], "url":""}
+  ],
+  "links":{"GitHub":"","LinkedIn":"","Instagram":"","Email":""}
+}
